@@ -1,5 +1,5 @@
 ---
-title: "TERRITORIA | Economics & Spatial Intelligence"
+title: 'TERRITORIA \| Economics & Spatial Intelligence'
 permalink: /territoria/
 author_profile: true
 ---
