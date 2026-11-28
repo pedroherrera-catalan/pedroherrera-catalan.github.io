@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-A full PDF version of my curriculum vitae (updated October 2026) is available
+A full PDF version of my curriculum vitae (updated November 2026) is available
 [here](/files/pedro-herrera-catalan-cv.pdf).
 
 Education
