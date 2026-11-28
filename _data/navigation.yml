@@ -2,6 +2,9 @@
 # Removing a link prevents it from showing in the header (but not from the site).
 
 main:
+  - title: "Territoria"
+    url: /territoria/
+
   - title: "Publications"
     url: /publications/
 
