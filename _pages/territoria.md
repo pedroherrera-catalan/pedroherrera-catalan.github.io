@@ -14,7 +14,13 @@ expansion and risk management.
 
 ## Service Lines
 
-### 1. Commercial Expansion Intelligence and Econometric Geomarketing (*Site Selection*)
+- [1. Commercial Expansion Intelligence and Econometric Geomarketing (*Site Selection*)](#site-selection)
+- [2. Automated Valuation Models (*AVM*) and Infrastructure-Driven Capital Gains Analysis](#avm)
+- [3. Territorial Impact Assessment and Socio-Environmental Risk](#territorial-risk)
+- [4. Spatial Optimisation of Logistics Networks, Distribution and Last-Mile Delivery](#logistics)
+- [5. Spatial Models of Credit Risk, Delinquency and Climate Catastrophes](#credit-risk)
+
+### 1. Commercial Expansion Intelligence and Econometric Geomarketing (*Site Selection*) {: #site-selection}
 
 *Retail* chains, pharmacies, banks, private clinics, educational institutions and franchises in
 Metropolitan Lima and intermediate cities (Arequipa, Trujillo, Piura, Huancayo) commit millions
@@ -32,7 +38,7 @@ a direct erosion of the return on invested capital.
   road networks, travel times, INEI census blocks, stratified maps, pedestrian and vehicular
   flows and the location of competitors.
 
-### 2. Automated Valuation Models (*AVM*) and Infrastructure-Driven Capital Gains Analysis
+### 2. Automated Valuation Models (*AVM*) and Infrastructure-Driven Capital Gains Analysis {: #avm}
 
 Real estate funds, urban developers, mortgage lenders and insurers need to forecast accurately
 how the value per square metre will evolve in Lima and the provinces in response to major public
@@ -48,7 +54,7 @@ their loan collateral precisely.
   geospatial visualisation to capture how the valuation of each urban attribute varies with its
   immediate surroundings.
 
-### 3. Territorial Impact Assessment and Socio-Environmental Risk (Mining and Energy *Spillovers*)
+### 3. Territorial Impact Assessment and Socio-Environmental Risk (Mining and Energy *Spillovers*) {: #territorial-risk}
 
 Mining, oil, electricity and infrastructure concession companies face growing social
 sustainability challenges and stringent demands from international investors to demonstrate how
@@ -67,7 +73,7 @@ international financing and reduces the effectiveness of social spending and Wor
   indicators of spatial association (LISA / Moran's I), regionalisation and spatial optimisation
   methods, and causal inference (spatial Difference-in-Differences and Synthetic Control)**.
 
-### 4. Spatial Optimisation of Logistics Networks, Distribution and Last-Mile Delivery
+### 4. Spatial Optimisation of Logistics Networks, Distribution and Last-Mile Delivery {: #logistics}
 
 Consumer goods companies, agro-exporters, logistics operators and telecommunications firms lose
 valuable points of operating margin owing to high road transport costs, urban congestion in
@@ -81,7 +87,7 @@ in underutilised fleets, missed deliveries and a direct loss of competitiveness.
   on hierarchical hexagonal spatial grids (H3) with operations research algorithms and vehicle
   routing optimisation (VRP)**.
 
-### 5. Spatial Models of Credit Risk, Delinquency and Climate Catastrophes
+### 5. Spatial Models of Credit Risk, Delinquency and Climate Catastrophes {: #credit-risk}
 
 Municipal savings banks (*Cajas Municipales*), finance companies, banks and insurers in Peru are
 highly exposed to concentrated geographic risks (El Niño events, droughts in the south, road
