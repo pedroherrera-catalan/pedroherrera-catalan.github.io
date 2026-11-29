@@ -256,3 +256,35 @@ hr           { margin: 1em 0; }
   letter-spacing: 0.01em;
   color: var(--global-text-color-light, inherit);
 }
+
+/* "Read more" disclosure inside each card — reveals the original, full-length
+   write-up (problem + methodology) without JavaScript. */
+.territoria-more {
+  margin-top: 0.7em;
+  border-top: 1px solid var(--global-border-color);
+  padding-top: 0.5em;
+
+  summary {
+    cursor: pointer;
+    list-style: none;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--global-link-color);
+
+    &::-webkit-details-marker { display: none; }
+    &::before { content: "+ "; }
+
+    .less { display: none; }
+  }
+
+  &[open] summary {
+    &::before { content: "\2212 "; }   // minus sign
+    .more { display: none; }
+    .less { display: inline; }
+  }
+
+  p {
+    font-size: 11px;
+    margin: 0.6em 0 0;
+  }
+}
