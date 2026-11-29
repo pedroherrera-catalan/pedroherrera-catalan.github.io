@@ -217,3 +217,42 @@ hr           { margin: 1em 0; }
 @media screen and (min-width: 1024px) {
   .author__avatar img { max-width: 320px; }
 }
+
+/* --------------------------------------------------------------------------
+   Territoria service-line cards: a 2-column grid of bordered cards instead
+   of long-form prose, so the page reads at a glance instead of top to bottom.
+   -------------------------------------------------------------------------- */
+.territoria-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 1em 0 1.4em;
+
+  @media screen and (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.territoria-card {
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+  padding: 14px 16px;
+  background: var(--global-footer-bg-color, #f7f7f7);
+
+  h3 {
+    margin: 0 0 0.45em;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.territoria-methods {
+  display: block;
+  margin-top: 0.6em;
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: var(--global-text-color-light, inherit);
+}
